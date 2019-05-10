@@ -1,9 +1,43 @@
-# Requirements
-* NVIDIA CUDA GPU
-* CUDA Toolkit
-* Python 3.6
+## Requirements
 
-Before installing, it is recommended for you to upgrade setuptools and pip:
+* [NVIDIA CUDA GPU](https://developer.nvidia.com/cuda-gpus): Compute Capability of the GPU must be at least 3.0.
+* [CUDA Toolkit](https://developer.nvidia.com/cuda-zone): Supported Versions: 8.0, 9.0, 9.1, 9.2 and 10.0.
+
+    (*Note: Qualia2.0 can be used without GPU*)
+* [Python 3.6](https://www.python.org/)
+
+## Installation
+Upgrade of setuptools and pip is recommended before the installation:
 ```bash
 $ pip install -U setuptools pip
 ```
+CUDA Toolkit version can be found by:
+```bash
+$ nvcc --version
+```
+Depending on the CUDA version you have installed on your host, choose the best option from following.
+```bash
+(For CUDA 8.0)
+$ python setup.py install --cuda 80
+(For CUDA 9.0)
+$ python setup.py install --cuda 90
+(For CUDA 9.1)
+$ python setup.py install --cuda 91
+(For CUDA 9.2)
+$ python setup.py install --cuda 92
+(For CUDA 10.0)
+$ python setup.py install --cuda 100
+(For without CUDA)
+$ python setup.py install
+```
+! For the installation on windows, there might be an error installing `fastrlock`. 
+If that is the case, use wheel from the following link:
+[fastrlock](https://www.lfd.uci.edu/~gohlke/pythonlibs/#fastrlock)
+
+! In order to utilize the full environment, `atari-py` and `box2d` should be installed.
+```bash
+$ pip install atari-py box2d
+```
+In case pip from the source did not work, use the wheel files from the following links:
+[ atari-py](https://github.com/Kojoley/atari-py/releases)
+[ box2d](https://www.lfd.uci.edu/~gohlke/pythonlibs/#pybox2d)
