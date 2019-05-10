@@ -4,7 +4,7 @@
 * [CUDA Toolkit](https://developer.nvidia.com/cuda-zone): Supported Versions: 8.0, 9.0, 9.1, 9.2 and 10.0.
 
     (*Note: Qualia2.0 can be used without GPU*)
-* [Python 3.6](https://www.python.org/)
+* [Python 3.6+](https://www.python.org/)
 
 ## Installation
 Upgrade of setuptools and pip is recommended before the installation:
