@@ -34,7 +34,7 @@ $ python setup.py install
 ```
 
 ## Supplemental Information
-* For the installation on windows, there might be an error installing `fastrlock`. 
+For the installation on windows, there might be an error installing `fastrlock`. 
 If that is the case, use wheel from the following link:
 [fastrlock](https://www.lfd.uci.edu/~gohlke/pythonlibs/#fastrlock)
 
