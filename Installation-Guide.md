@@ -1,7 +1,7 @@
 ## Requirements
 
 * [NVIDIA CUDA GPU](https://developer.nvidia.com/cuda-gpus): Compute Capability of the GPU must be at least 3.0.
-* [CUDA Toolkit](https://developer.nvidia.com/cuda-zone): Supported Versions: 8.0, 9.0, 9.1, 9.2 and 10.0.
+* [CUDA Toolkit](https://developer.nvidia.com/cuda-zone): Supported Versions: 8.0, 9.0, 9.1, 9.2, 10.0, and 10.1.
 
     (*Note: Qualia2.0 can be used without GPU*)
 * [Python 3.6+](https://www.python.org/)
@@ -34,9 +34,18 @@ $ python setup.py install
 ```
 
 ## Supplemental Information
-For the installation on windows, there might be an error installing `fastrlock`. 
+* For the installation on windows, there might be an error installing `fastrlock`. 
 If that is the case, use wheel from the following link:
 [fastrlock](https://www.lfd.uci.edu/~gohlke/pythonlibs/#fastrlock)
+
+Note that you do need to install the wheel package first:
+```bash
+$ pip install wheel
+```
+Then,
+```bash
+$ pip install /path/to/the/wheel_file.whl
+```
 
 In order to utilize the full environment, `atari-py` and `box2d` should be installed.
 ```bash
