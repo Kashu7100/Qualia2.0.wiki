@@ -36,25 +36,26 @@ $ python setup.py install
 ## Supplemental Information
 For the installation on windows, there might be an error installing `fastrlock`. 
 If that is the case, use wheel from the following link:
-[fastrlock](https://www.lfd.uci.edu/~gohlke/pythonlibs/#fastrlock)
+* [fastrlock](https://www.lfd.uci.edu/~gohlke/pythonlibs/#fastrlock)
 
-Note that you do need to install the wheel package first:
-```bash
-$ pip install wheel
-```
-Then,
-```bash
-$ pip install /path/to/the/wheel_file.whl
-```
+> Note that you do need to install the wheel package first:
+> ```bash
+> $ pip install wheel
+> ```
+> Then,
+> ```bash
+> $ pip install /path/to/the/wheel_file.whl
+> ```
 
 In order to utilize the full environment, `atari-py`, `box2d`, and `mujoco-py` should be installed.
+### Install atari-py and box2d
 ```bash
 $ pip install atari-py box2d
 ```
 In case pip from the source did not work, use the wheel files from the following links:
 * [ atari-py](https://github.com/Kojoley/atari-py/releases)
 * [ box2d](https://www.lfd.uci.edu/~gohlke/pythonlibs/#pybox2d)
-
+### Install mujoco-py
 ```bash
 $ git clone https://github.com/openai/mujoco-py.git
 $ cd mujoco-py
@@ -63,3 +64,11 @@ $ pip install -r requirements.dev.txt
 $ python setup.py install
 ```
 To run `mujoco-py`, [MuJoCo](http://www.mujoco.org/index.html) needs to be installed on the machine.
+### Install MuJoCo
+1. Obtain a 30-day free trial on the [MuJoCo website](https://www.roboti.us/license.html)
+   or free license if you are a student.
+   The license key will arrive in an email with your username and password.
+2. Download the MuJoCo version 2.0 binaries.
+3. Unzip the downloaded `mujoco200` directory into `~/.mujoco/mujoco200`,
+   and place your license key (the `mjkey.txt` file from your email)
+   at `~/.mujoco/mjkey.txt`.
