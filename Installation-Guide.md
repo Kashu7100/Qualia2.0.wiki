@@ -64,7 +64,7 @@ $ pip install -r requirements.dev.txt
 $ python setup.py install
 ```
 * To run `mujoco-py`, [MuJoCo](http://www.mujoco.org/index.html) needs to be installed on the machine.
-* For windows, install [Microsoft Visual C++ Build Tools 2015](https://download.microsoft.com/download/5/f/7/5f7acaeb-8363-451f-9425-68a90f98b238/visualcppbuildtools_full.exe?fixForIE=.exe] with Windows 8.1 SDK and Windows 10 SDK options
+* For windows, install [Microsoft Visual C++ Build Tools 2015](https://download.microsoft.com/download/5/f/7/5f7acaeb-8363-451f-9425-68a90f98b238/visualcppbuildtools_full.exe?fixForIE=.exe) with Windows 8.1 SDK and Windows 10 SDK options
 ### Install MuJoCo
 1. Obtain a 30-day free trial on the [MuJoCo website](https://www.roboti.us/license.html)
    or free license if you are a student.
