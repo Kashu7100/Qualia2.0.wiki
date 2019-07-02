@@ -47,10 +47,19 @@ Then,
 $ pip install /path/to/the/wheel_file.whl
 ```
 
-In order to utilize the full environment, `atari-py` and `box2d` should be installed.
+In order to utilize the full environment, `atari-py`, `box2d`, and `mujoco-py` should be installed.
 ```bash
 $ pip install atari-py box2d
 ```
 In case pip from the source did not work, use the wheel files from the following links:
 * [ atari-py](https://github.com/Kojoley/atari-py/releases)
 * [ box2d](https://www.lfd.uci.edu/~gohlke/pythonlibs/#pybox2d)
+
+```bash
+$ git clone https://github.com/openai/mujoco-py.git
+$ cd mujoco-py
+$ pip install -r requirements.txt
+$ pip install -r requirements.dev.txt
+$ python setup.py install
+```
+To run `mujoco-py`, [MuJoCo](http://www.mujoco.org/index.html) needs to be installed on the machine.
