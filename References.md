@@ -4,3 +4,4 @@
 
 [3] Patel, A. (2019). Hands-On Unsupervised Learning Using Python. [S.l.]: O'Reilly Media, Inc.
 
+[4] Fortunato, M., Azar, M., Piot, B., and others. (2018). [NOISYNETWORKS FOREXPLORATION](https://arxiv.org/pdf/1706.10295.pdf). 
