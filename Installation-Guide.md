@@ -47,7 +47,7 @@ If that is the case, use wheel from the following link:
 > $ pip install /path/to/the/wheel_file.whl
 > ```
 
-In order to utilize the full environment, `atari-py`, `box2d`, and `mujoco-py` should be installed.
+In order to utilize the full environment, `atari-py`, `box2d`, `pybullet-gym` and `mujoco-py` should be installed.
 ### Install atari-py and box2d
 ```bash
 $ pip install atari-py box2d
@@ -56,7 +56,7 @@ In case pip from the source did not work, use the wheel files from the following
 * [ atari-py](https://github.com/Kojoley/atari-py/releases)
 * [ box2d](https://www.lfd.uci.edu/~gohlke/pythonlibs/#pybox2d)
 
-### Install Pybullet-Gym
+### Install pybullet-gym
 ```bash
 git clone https://github.com/benelot/pybullet-gym.git
 cd pybullet-gym
