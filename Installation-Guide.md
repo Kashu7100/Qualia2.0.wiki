@@ -55,6 +55,14 @@ $ pip install atari-py box2d
 In case pip from the source did not work, use the wheel files from the following links:
 * [ atari-py](https://github.com/Kojoley/atari-py/releases)
 * [ box2d](https://www.lfd.uci.edu/~gohlke/pythonlibs/#pybox2d)
+
+### Install Pybullet-Gym
+```bash
+git clone https://github.com/benelot/pybullet-gym.git
+cd pybullet-gym
+pip install -e .
+```
+
 ### Install mujoco-py
 ```bash
 $ git clone https://github.com/openai/mujoco-py.git
