@@ -7,7 +7,7 @@
 [4] Fortunato, M., Azar, M., Piot, B., and others. (2018). [NOISYNETWORKS FOREXPLORATION](https://arxiv.org/pdf/1706.10295.pdf). 
 
 ---
-### data-sets
+### datasets
 [1] Y. LeCun, L. Bottou, Y. Bengio, and P. Haffner. "Gradient-based learning applied to document recognition." Proceedings of the IEEE, 86(11):2278-2324, November 1998.
 
 [2] Han Xiao, Kashif Rasul, Roland Vollgraf. "Fashion-MNIST: a Novel Image Dataset for Benchmarking Machine Learning Algorithms." arXiv:1708.07747
