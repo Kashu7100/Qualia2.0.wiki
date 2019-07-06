@@ -15,3 +15,7 @@
 [3] Cohen, G., Afshar, S., Tapson, J., & van Schaik, A. (2017). EMNIST: an extension of MNIST to handwritten letters. Retrieved from http://arxiv.org/abs/1702.05373
 
 [4] Alex Krizhevsky. "CIFAR-10 and CIFAR-100 datasets"
+
+[5] Tarin Clanuwat et al. "Deep Learning for Classical Japanese Literature." arXiv:1812.01718
+
+[6] G.  Brockman,  V.  Cheung,  L.  Pettersson,  J.  Schneider,  J.  Schulman,J. Tang, and W. Zaremba, “Openai gym,” 2016
