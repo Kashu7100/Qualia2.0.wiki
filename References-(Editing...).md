@@ -1,14 +1,17 @@
+## Books
 [1] Bengio, Y., Goodfellow, I. and Courville, A. (2017). Deep learning. Massachusetts: MIT Press.
 
-[2] Pytorch.org. (2019). PyTorch documentation — PyTorch master documentation. [online] Available at: https://pytorch.org/docs/stable/index.html.
+[2] Patel, A. (2019). Hands-On Unsupervised Learning Using Python. [S.l.]: O'Reilly Media, Inc.
 
-[3] Patel, A. (2019). Hands-On Unsupervised Learning Using Python. [S.l.]: O'Reilly Media, Inc.
-
-[4] Fortunato, M., Azar, M., Piot, B., and others. (2018). [NOISYNETWORKS FOREXPLORATION](https://arxiv.org/pdf/1706.10295.pdf). 
+## Papers
+### reinforcement learning
+[1] Fortunato, M., Azar, M., Piot, B., and others. (2018). [NOISYNETWORKS FOREXPLORATION](https://arxiv.org/pdf/1706.10295.pdf). 
 
 ### word model
 [1] Tomas Mikolov, Kai Chen, Greg Corrado, and Jeffrey Dean. Efficient estimation of word representations in vector space. ICLR Workshop, 2013.
 
+## Online resources
+[1] Pytorch.org. (2019). PyTorch documentation — PyTorch master documentation. [online] Available at: https://pytorch.org/docs/stable/index.html.
 ---
 ## Datasets
 [1] Y. LeCun, L. Bottou, Y. Bengio, and P. Haffner. "Gradient-based learning applied to document recognition." Proceedings of the IEEE, 86(11):2278-2324, November 1998.
