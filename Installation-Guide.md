@@ -34,10 +34,15 @@ $ python setup.py install
 ```
 
 ## Supplemental Information
-For the installation on windows, there might be an error installing `fastrlock`. 
-If that is the case, use wheel from the following link:
-* [fastrlock](https://www.lfd.uci.edu/~gohlke/pythonlibs/#fastrlock)
+For the installation on windows, there might be some error during the installation. 
 
+Here are some wheel files that might help:
+
+* [fastrlock](https://www.lfd.uci.edu/~gohlke/pythonlibs/#fastrlock)
+* [atari-py](https://github.com/Kojoley/atari-py/releases)
+* [box2d](https://www.lfd.uci.edu/~gohlke/pythonlibs/#pybox2d)
+
+The way to install from wheel:
 > Note that you do need to install the wheel package first:
 > ```bash
 > $ pip install wheel
@@ -47,14 +52,6 @@ If that is the case, use wheel from the following link:
 > $ pip install /path/to/the/wheel_file.whl
 > ```
 
-In order to utilize the full environment, `atari-py`, `box2d`, `pybullet-gym` and `mujoco-py` should be installed.
-### Install atari-py and box2d
-```bash
-$ pip install atari-py box2d-py
-```
-In case pip from the source did not work, use the wheel files from the following links:
-* [ atari-py](https://github.com/Kojoley/atari-py/releases)
-* [ box2d](https://www.lfd.uci.edu/~gohlke/pythonlibs/#pybox2d)
 
 ### Install pybullet-gym
 ```bash
