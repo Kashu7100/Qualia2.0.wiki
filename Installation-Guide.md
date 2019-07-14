@@ -34,6 +34,7 @@ $ python setup.py install
 ```
 
 ## Supplemental Information
+### Installation on Windows
 For the installation on windows, there might be some error during the installation. 
 
 Here are some wheel files that might help:
