@@ -43,7 +43,7 @@ Here are some wheel files that might help:
 * [atari-py](https://github.com/Kojoley/atari-py/releases)
 * [box2d](https://www.lfd.uci.edu/~gohlke/pythonlibs/#pybox2d)
 
-The way to install from wheel:
+The way to install from wheel is:
 > Note that you do need to install the wheel package first:
 > ```bash
 > $ pip install wheel
