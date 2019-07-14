@@ -4,6 +4,9 @@
 [2] Patel, A. (2019). Hands-On Unsupervised Learning Using Python. [S.l.]: O'Reilly Media, Inc.
 
 ## Papers
+### optimizers
+[1] Kingma, D. and Ba, J. (2017) Adam: a Method for Stochastic Optimization 
+
 ### reinforcement learning
 [1] Fortunato, M., Azar, M., Piot, B., and others. (2018). [NOISYNETWORKS FOREXPLORATION](https://arxiv.org/pdf/1706.10295.pdf). 
 
