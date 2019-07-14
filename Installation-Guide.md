@@ -53,15 +53,19 @@ The way to install from wheel:
 > $ pip install /path/to/the/wheel_file.whl
 > ```
 
+### RL environments
+For several challenging continuous control environments, OpenAI gym requires the user to install MuJoCo, a commercial physics engine which requires a license to run for longer than 30 days. Here are two options:
 
-### Install pybullet-gym
-```bash
-git clone https://github.com/benelot/pybullet-gym.git
-cd pybullet-gym
-pip install -e .
-```
+#### 1. Install MuJoCo
+1. Obtain a 30-day free trial on the [MuJoCo website](https://www.roboti.us/license.html)
+   or free license if you are a student.
+   The license key will arrive in an email with your username and password.
+2. Download the MuJoCo version 2.0 binaries.
+3. Unzip the downloaded `mujoco200` directory into `~/.mujoco/mujoco200`,
+   and place your license key (the `mjkey.txt` file from your email)
+   at `~/.mujoco/mjkey.txt`.
 
-### Install mujoco-py
+4. Install mujoco-py
 ```bash
 $ git clone https://github.com/openai/mujoco-py.git
 $ cd mujoco-py
@@ -71,11 +75,18 @@ $ python setup.py install
 ```
 * To run `mujoco-py`, [MuJoCo](http://www.mujoco.org/index.html) needs to be installed on the machine.
 * For windows, install [Microsoft Visual C++ Build Tools 2015](https://download.microsoft.com/download/5/f/7/5f7acaeb-8363-451f-9425-68a90f98b238/visualcppbuildtools_full.exe?fixForIE=.exe) with Windows 8.1 SDK and Windows 10 SDK options
-### Install MuJoCo
-1. Obtain a 30-day free trial on the [MuJoCo website](https://www.roboti.us/license.html)
-   or free license if you are a student.
-   The license key will arrive in an email with your username and password.
-2. Download the MuJoCo version 2.0 binaries.
-3. Unzip the downloaded `mujoco200` directory into `~/.mujoco/mujoco200`,
-   and place your license key (the `mjkey.txt` file from your email)
-   at `~/.mujoco/mjkey.txt`.
+
+5. Install roboschool
+```bash
+$ pip install roboschool
+```
+
+#### 2. Install PyBullet Gymperium
+> PyBullet Gymperium is an open-source implementation of the OpenAI Gym MuJoCo environments for use with the OpenAI Gym Reinforcement Learning Research Platform in support of open research.
+```bash
+git clone https://github.com/benelot/pybullet-gym.git
+cd pybullet-gym
+pip install -e .
+```
+
+
