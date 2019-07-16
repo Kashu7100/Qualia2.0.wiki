@@ -8,7 +8,8 @@
 [1] Kingma, D. and Ba, J. (2017) Adam: a Method for Stochastic Optimization 
 
 ### reinforcement learning
-[1] Fortunato, M., Azar, M., Piot, B., and others. (2018). [NOISYNETWORKS FOREXPLORATION](https://arxiv.org/pdf/1706.10295.pdf). 
+[1] Schultx, W., et al. (1997) Predictive Reward Signal of Dopamine Neurons Science 275: 1593-1599
+[2] Fortunato, M., Azar, M., Piot, B., and others. (2018). [NOISYNETWORKS FOREXPLORATION](https://arxiv.org/pdf/1706.10295.pdf). 
 
 ### word model
 [1] Tomas Mikolov, Kai Chen, Greg Corrado, and Jeffrey Dean. Efficient estimation of word representations in vector space. ICLR Workshop, 2013.
