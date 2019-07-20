@@ -7,6 +7,8 @@
 ### optimizers
 [1] Kingma, D. and Ba, J. (2017) Adam: a Method for Stochastic Optimization 
 
+[2] Matthew D. Zeiler (2012) ADADELTA: An Adaptive Learning Rate Method
+
 ### reinforcement learning
 [1] Schultx, W., et al. (1997) Predictive Reward Signal of Dopamine Neurons Science 275: 1593-1599
 
