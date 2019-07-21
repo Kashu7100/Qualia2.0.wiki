@@ -35,10 +35,11 @@
 
 [5] Tarin Clanuwat et al. "Deep Learning for Classical Japanese Literature." arXiv:1812.01718
 
-[6] G.  Brockman,  V.  Cheung,  L.  Pettersson,  J.  Schneider,  J.  Schulman,J. Tang, and W. Zaremba, “Openai gym,” 2016
+[6] G.B. Huang, M. Ramesh, T. Berg, E. Learned-Miller. "Labeled Faces in the Wild: A Database for Studying Face Recognition in Unconstrained Environments." University of Massachusetts, Amherst, Technical Report 07-49, 2007. 
 
-[7] G.B. Huang, M. Ramesh, T. Berg, E. Learned-Miller. "Labeled Faces in the Wild: A Database for Studying Face Recognition in Unconstrained Environments." University of Massachusetts, Amherst, Technical Report 07-49, 2007. 
+[7] "LFWcrop Face Dataset" Retrieved from http://conradsanderson.id.au/lfwcrop/
 
-[8] "LFWcrop Face Dataset" Retrieved from http://conradsanderson.id.au/lfwcrop/
+[8] "KMNIST Dataset" (created by CODH), adapted from "Kuzushiji Dataset" (created by NIJL and others), doi:10.20676/00000341
 
-[9] "KMNIST Dataset" (created by CODH), adapted from "Kuzushiji Dataset" (created by NIJL and others), doi:10.20676/00000341
+## Environments
+[1] G.  Brockman,  V.  Cheung,  L.  Pettersson,  J.  Schneider,  J.  Schulman,J. Tang, and W. Zaremba, “Openai gym,” 2016
