@@ -16,11 +16,11 @@
 
 [3] Hado V., Arthur G., and David S. (2015) Deep Reinforcement Learning with Double Q-learning [online] Available at: https://arxiv.org/pdf/1509.06461.pdf
 
-[3] A.Nair et al. (2015). Massively Parallel Methods for Deep Reinforcement Learning [online] Available at: https://arxiv.org/pdf/1507.04296.pdf
+[4] A.Nair et al. (2015). Massively Parallel Methods for Deep Reinforcement Learning [online] Available at: https://arxiv.org/pdf/1507.04296.pdf
 
-[4] Z.Wang et al (2016). Dueling Network Architectures for Deep Reinforcement Learning [online] Available at:  https://arxiv.org/pdf/1511.06581.pdf
+[5] Z.Wang et al (2016). Dueling Network Architectures for Deep Reinforcement Learning [online] Available at:  https://arxiv.org/pdf/1511.06581.pdf
 
-[5] Fortunato, M., Azar, M., Piot, B., and others. (2018). Noisy Networks for Exploration [online] Available at: https://arxiv.org/pdf/1706.10295.pdf. 
+[6] Fortunato, M., Azar, M., Piot, B., and others. (2018). Noisy Networks for Exploration [online] Available at: https://arxiv.org/pdf/1706.10295.pdf. 
 
 ### word model
 [1] Tomas Mikolov, Kai Chen, Greg Corrado, and Jeffrey Dean. Efficient estimation of word representations in vector space. ICLR Workshop, 2013.
