@@ -9,6 +9,10 @@
 
 [5] 斎藤康毅 (2018). ゼロから作る Deep Learning 2. O'Reilly Japan
 
+[6] 坪井裕太ら (2017). 深層学習による自然言語処理. 講談社
+
+[7] 原田達也 (2017). 画像認識. 講談社
+
 ## Papers
 ### Optimizer
 [1] Kingma, D. and Ba, J. (2017) Adam: a Method for Stochastic Optimization 
