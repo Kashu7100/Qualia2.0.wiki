@@ -15,25 +15,25 @@
 
 ## Papers
 ### Optimizer
-[1] Kingma, D. and Ba, J. (2017) Adam: a Method for Stochastic Optimization [online] Available at: https://arxiv.org/pdf/1412.6980.pdf
+[1] Kingma, D. and Ba, J. (2017) Adam: a Method for Stochastic Optimization. Retrieved from: https://arxiv.org/pdf/1412.6980.pdf
 
-[2] Matthew D. Zeiler (2012) ADADELTA: An Adaptive Learning Rate Method [online] Available at: https://arxiv.org/pdf/1212.5701.pdf
+[2] Matthew D. Zeiler (2012) ADADELTA: An Adaptive Learning Rate Method. Retrieved from: https://arxiv.org/pdf/1212.5701.pdf
 
 ### Reinforcement learning
 [1] Schultx, W., et al. (1997) Predictive Reward Signal of Dopamine Neurons Science 275: 1593-1599
 
 [2] Doya K. (2007). Reinforcement learning: Computational theory and biological mechanisms. HFSP journal, 1(1), 30–40. doi:10.2976/1.2732246/10.2976/1
 
-[3] Hado V., Arthur G., and David S. (2015) Deep Reinforcement Learning with Double Q-learning [online] Available at: https://arxiv.org/pdf/1509.06461.pdf
+[3] Hado V., Arthur G., and David S. (2015) Deep Reinforcement Learning with Double Q-learning. Retrieved from: https://arxiv.org/pdf/1509.06461.pdf
 
-[4] A.Nair et al. (2015). Massively Parallel Methods for Deep Reinforcement Learning [online] Available at: https://arxiv.org/pdf/1507.04296.pdf
+[4] A.Nair et al. (2015). Massively Parallel Methods for Deep Reinforcement Learning. Retrieved from: https://arxiv.org/pdf/1507.04296.pdf
 
-[5] Z.Wang et al (2016). Dueling Network Architectures for Deep Reinforcement Learning [online] Available at:  https://arxiv.org/pdf/1511.06581.pdf
+[5] Z.Wang et al (2016). Dueling Network Architectures for Deep Reinforcement Learning. Retrieved from:  https://arxiv.org/pdf/1511.06581.pdf
 
 [6] Schaul, T., Quan, J., Antonoglou, I., and Silver, D. (2015). 
-Prioritized Experience Replay [online] Available at: https://arxiv.org/pdf/1511.05952.pdf  
+Prioritized Experience Replay. Retrieved from: https://arxiv.org/pdf/1511.05952.pdf  
 
-[7] Fortunato, M., Azar, M., Piot, B., and others. (2018). Noisy Networks for Exploration [online] Available at: https://arxiv.org/pdf/1706.10295.pdf. 
+[7] Fortunato, M., Azar, M., Piot, B., and others. (2018). Noisy Networks for Exploration. Retrieved from: https://arxiv.org/pdf/1706.10295.pdf. 
 
 ### Word model
 [1] Tomas Mikolov, Kai Chen, Greg Corrado, and Jeffrey Dean. Efficient estimation of word representations in vector space. ICLR Workshop, 2013.
@@ -48,7 +48,7 @@ Prioritized Experience Replay [online] Available at: https://arxiv.org/pdf/1511.
 
 [2] Han Xiao, Kashif Rasul, Roland Vollgraf. "Fashion-MNIST: a Novel Image Dataset for Benchmarking Machine Learning Algorithms." arXiv:1708.07747
 
-[3] Cohen, G., Afshar, S., Tapson, J., & van Schaik, A. (2017). EMNIST: an extension of MNIST to handwritten letters. Retrieved from http://arxiv.org/abs/1702.05373
+[3] Cohen, G., Afshar, S., Tapson, J., & van Schaik, A. (2017). EMNIST: an extension of MNIST to handwritten letters. Retrieved from: http://arxiv.org/abs/1702.05373
 
 [4] Alex Krizhevsky. "CIFAR-10 and CIFAR-100 datasets"
 
