@@ -35,6 +35,9 @@ Prioritized Experience Replay. Retrieved from: https://arxiv.org/pdf/1511.05952.
 
 [7] Fortunato, M., Azar, M., Piot, B., and others. (2018). Noisy Networks for Exploration. Retrieved from: https://arxiv.org/pdf/1706.10295.pdf. 
 
+### GANs
+[1] Alec Radford, Luke Metz, Soumith Chintala. (2016). Unsupervised Representation Learning with Deep Convolutional Generative Adversarial Networks. Retrieved from: https://arxiv.org/pdf/1511.06434.pdf 
+
 ### Word model
 [1] Tomas Mikolov, Kai Chen, Greg Corrado, and Jeffrey Dean. Efficient estimation of word representations in vector space. ICLR Workshop, 2013.
 
