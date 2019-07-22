@@ -30,7 +30,10 @@
 
 [5] Z.Wang et al (2016). Dueling Network Architectures for Deep Reinforcement Learning [online] Available at:  https://arxiv.org/pdf/1511.06581.pdf
 
-[6] Fortunato, M., Azar, M., Piot, B., and others. (2018). Noisy Networks for Exploration [online] Available at: https://arxiv.org/pdf/1706.10295.pdf. 
+[6] Schaul, T., Quan, J., Antonoglou, I., and Silver, D. (2015). 
+Prioritized Experience Replay [online] Available at: https://arxiv.org/pdf/1511.05952.pdf  
+
+[7] Fortunato, M., Azar, M., Piot, B., and others. (2018). Noisy Networks for Exploration [online] Available at: https://arxiv.org/pdf/1706.10295.pdf. 
 
 ### Word model
 [1] Tomas Mikolov, Kai Chen, Greg Corrado, and Jeffrey Dean. Efficient estimation of word representations in vector space. ICLR Workshop, 2013.
