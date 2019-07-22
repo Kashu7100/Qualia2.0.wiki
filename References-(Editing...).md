@@ -44,7 +44,9 @@ Prioritized Experience Replay. Retrieved from: https://arxiv.org/pdf/1511.05952.
 ## Online resources
 [1] Pytorch.org. (2019). PyTorch documentation — PyTorch master documentation. [online] Available at: https://pytorch.org/docs/stable/index.html.
 
-[2] SciPy.org. (2019) Numpy documentation - NumPy v1.16 Manual. [online] Available at: https://docs.scipy.org/doc/numpy/
+[2] SciPy.org. (2019). Numpy documentation - NumPy v1.16 Manual. [online] Available at: https://docs.scipy.org/doc/numpy/
+
+[3] Wikipedia.org. (2019). Automatic differentiation. [online] Available at: https://en.wikipedia.org/wiki/Automatic_differentiation
 
 ## Datasets
 [1] Y. LeCun, L. Bottou, Y. Bengio, and P. Haffner. (1998). Gradient-based learning applied to document recognition. Retrieved from: http://vision.stanford.edu/cs598_spring07/papers/Lecun98.pdf
