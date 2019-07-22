@@ -44,9 +44,9 @@ Prioritized Experience Replay. Retrieved from: https://arxiv.org/pdf/1511.05952.
 [2] SciPy.org. (2019) Numpy documentation - NumPy v1.16 Manual. [online] Available at: https://docs.scipy.org/doc/numpy/
 
 ## Datasets
-[1] Y. LeCun, L. Bottou, Y. Bengio, and P. Haffner. "Gradient-based learning applied to document recognition." Proceedings of the IEEE, 86(11):2278-2324, November 1998.
+[1] Y. LeCun, L. Bottou, Y. Bengio, and P. Haffner. (1998). Gradient-based learning applied to document recognition. Retrieved from: http://vision.stanford.edu/cs598_spring07/papers/Lecun98.pdf
 
-[2] Han Xiao, Kashif Rasul, Roland Vollgraf. "Fashion-MNIST: a Novel Image Dataset for Benchmarking Machine Learning Algorithms." arXiv:1708.07747
+[2] Han Xiao, Kashif Rasul, Roland Vollgraf. (2017). Fashion-MNIST: a Novel Image Dataset for Benchmarking Machine Learning Algorithms. Retrieved from: https://arxiv.org/pdf/1708.07747.pdf
 
 [3] Cohen, G., Afshar, S., Tapson, J., & van Schaik, A. (2017). EMNIST: an extension of MNIST to handwritten letters. Retrieved from: http://arxiv.org/abs/1702.05373
 
