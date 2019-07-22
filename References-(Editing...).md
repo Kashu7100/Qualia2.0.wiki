@@ -1,7 +1,13 @@
 ## Books
 [1] Bengio, Y., Goodfellow, I. and Courville, A. (2017). Deep learning. Massachusetts: MIT Press.
 
-[2] Patel, A. (2019). Hands-On Unsupervised Learning Using Python. [S.l.]: O'Reilly Media, Inc.
+[2] Patel, A. (2019). Hands-On Unsupervised Learning Using Python. O'Reilly Media, Inc.
+
+[3] 牧野貴樹ら (2017). これからの強化学習. 森北出版
+
+[4] 久保隆宏 (2019). Pythonで学ぶ強化学習. 講談社
+
+[5] 斎藤康毅 (2018). ゼロから作る Deep Learning 2. O'Reilly Japan
 
 ## Papers
 ### Optimizer
