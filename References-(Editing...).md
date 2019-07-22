@@ -4,12 +4,12 @@
 [2] Patel, A. (2019). Hands-On Unsupervised Learning Using Python. [S.l.]: O'Reilly Media, Inc.
 
 ## Papers
-### optimizers
+### Optimizer
 [1] Kingma, D. and Ba, J. (2017) Adam: a Method for Stochastic Optimization 
 
 [2] Matthew D. Zeiler (2012) ADADELTA: An Adaptive Learning Rate Method
 
-### reinforcement learning
+### Reinforcement learning
 [1] Schultx, W., et al. (1997) Predictive Reward Signal of Dopamine Neurons Science 275: 1593-1599
 
 [2] Doya K. (2007). Reinforcement learning: Computational theory and biological mechanisms. HFSP journal, 1(1), 30–40. doi:10.2976/1.2732246/10.2976/1
@@ -22,7 +22,7 @@
 
 [6] Fortunato, M., Azar, M., Piot, B., and others. (2018). Noisy Networks for Exploration [online] Available at: https://arxiv.org/pdf/1706.10295.pdf. 
 
-### word model
+### Word model
 [1] Tomas Mikolov, Kai Chen, Greg Corrado, and Jeffrey Dean. Efficient estimation of word representations in vector space. ICLR Workshop, 2013.
 
 ## Online resources
