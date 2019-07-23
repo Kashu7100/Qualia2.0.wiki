@@ -66,4 +66,4 @@ Prioritized Experience Replay. Retrieved from: https://arxiv.org/pdf/1511.05952.
 [8] "KMNIST Dataset" (created by CODH), adapted from "Kuzushiji Dataset" (created by NIJL and others), doi:10.20676/00000341
 
 ## Environments
-[1] G.  Brockman,  V.  Cheung,  L.  Pettersson,  J.  Schneider,  J.  Schulman,J. Tang, and W. Zaremba. (2016). Openai gym.
+[1] G.  Brockman,  V.  Cheung,  L.  Pettersson,  J.  Schneider,  J.  Schulman,J. Tang, and W. Zaremba. (2016). Openai gym. Retrieved from: https://arxiv.org/pdf/1606.01540.pdf
