@@ -19,7 +19,7 @@
 
 [2] Matthew D. Zeiler (2012). ADADELTA: An Adaptive Learning Rate Method. Retrieved from: https://arxiv.org/pdf/1212.5701.pdf
 
-### Reinforcement learning
+### RL
 [1] Schultx, W. (1997). Predictive Reward Signal of Dopamine Neurons Science 275: 1593-1599
 
 [2] Doya K. (2007). Reinforcement learning: Computational theory and biological mechanisms. HFSP journal, 1(1), 30–40. doi:10.2976/1.2732246/10.2976/1
@@ -37,14 +37,14 @@ Prioritized Experience Replay. Retrieved from: https://arxiv.org/pdf/1511.05952.
 
 [8] Fortunato, M., Azar, M., Piot, B., and others. (2018). Noisy Networks for Exploration. Retrieved from: https://arxiv.org/pdf/1706.10295.pdf. 
 
-### GANs
+### GAN
 [1] Alec Radford, Luke Metz, Soumith Chintala. (2016). Unsupervised Representation Learning with Deep Convolutional Generative Adversarial Networks. Retrieved from: https://arxiv.org/pdf/1511.06434.pdf 
 
 [2] Mirza, M., Osindero, S. (2014). Conditional Generative Adversarial Nets. Retrieved from: https://arxiv.org/pdf/1411.1784
 
 [3] Zhu, J., Park, T., and others. (2018). Unpaired Image-to-Image Translation using Cycle-Consistent Adversarial Networks. Retrieved from: https://arxiv.org/pdf/1703.10593.pdf
 
-### Word model
+### NLP
 [1] Mikolov, T., Chen, K., Corrado, G., and Dean, J. (2013). Efficient estimation of word representations in vector space. Retrieved from: https://arxiv.org/pdf/1301.3781.pdf
 
 ### Datasets
