@@ -45,14 +45,7 @@ Prioritized Experience Replay. Retrieved from: https://arxiv.org/pdf/1511.05952.
 ### Word model
 [1] Tomas Mikolov, Kai Chen, Greg Corrado, and Jeffrey Dean. Efficient estimation of word representations in vector space. ICLR Workshop, 2013.
 
-## Online resources
-[1] Pytorch.org. (2019). PyTorch documentation — PyTorch master documentation. [online] Available at: https://pytorch.org/docs/stable/index.html.
-
-[2] SciPy.org. (2019). Numpy documentation - NumPy v1.16 Manual. [online] Available at: https://docs.scipy.org/doc/numpy/
-
-[3] Wikipedia.org. (2019). Automatic differentiation. [online] Available at: https://en.wikipedia.org/wiki/Automatic_differentiation
-
-## Datasets
+### Datasets
 [1] Y. LeCun, L. Bottou, Y. Bengio, and P. Haffner. (1998). Gradient-based learning applied to document recognition. Retrieved from: http://vision.stanford.edu/cs598_spring07/papers/Lecun98.pdf
 
 [2] Han Xiao, Kashif Rasul, Roland Vollgraf. (2017). Fashion-MNIST: a Novel Image Dataset for Benchmarking Machine Learning Algorithms. Retrieved from: https://arxiv.org/pdf/1708.07747.pdf
@@ -69,5 +62,12 @@ Prioritized Experience Replay. Retrieved from: https://arxiv.org/pdf/1511.05952.
 
 [8] "KMNIST Dataset" (created by CODH), adapted from "Kuzushiji Dataset" (created by NIJL and others), doi:10.20676/00000341
 
-## Environments
+### Environments
 [1] G.  Brockman,  V.  Cheung,  L.  Pettersson,  J.  Schneider,  J.  Schulman,J. Tang, and W. Zaremba. (2016). Openai gym. Retrieved from: https://arxiv.org/pdf/1606.01540.pdf
+
+## Online resources
+[1] Pytorch.org. (2019). PyTorch documentation — PyTorch master documentation. [online] Available at: https://pytorch.org/docs/stable/index.html.
+
+[2] SciPy.org. (2019). Numpy documentation - NumPy v1.16 Manual. [online] Available at: https://docs.scipy.org/doc/numpy/
+
+[3] Wikipedia.org. (2019). Automatic differentiation. [online] Available at: https://en.wikipedia.org/wiki/Automatic_differentiation
