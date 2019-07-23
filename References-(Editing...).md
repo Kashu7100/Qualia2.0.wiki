@@ -38,6 +38,10 @@ Prioritized Experience Replay. Retrieved from: https://arxiv.org/pdf/1511.05952.
 ### GANs
 [1] Alec Radford, Luke Metz, Soumith Chintala. (2016). Unsupervised Representation Learning with Deep Convolutional Generative Adversarial Networks. Retrieved from: https://arxiv.org/pdf/1511.06434.pdf 
 
+[2] Mirza, M., Osindero, S. (2014). Conditional Generative Adversarial Nets. Retrieved from: https://arxiv.org/pdf/1411.1784
+
+[3] Zhu, J., Park, T., and others. (2018). Unpaired Image-to-Image Translation using Cycle-Consistent Adversarial Networks. Retrieved from: https://arxiv.org/pdf/1703.10593.pdf
+
 ### Word model
 [1] Tomas Mikolov, Kai Chen, Greg Corrado, and Jeffrey Dean. Efficient estimation of word representations in vector space. ICLR Workshop, 2013.
 
