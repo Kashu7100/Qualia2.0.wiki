@@ -15,16 +15,16 @@
 
 ## Papers
 ### Optimizer
-[1] Kingma, D. and Ba, J. (2017) Adam: a Method for Stochastic Optimization. Retrieved from: https://arxiv.org/pdf/1412.6980.pdf
+[1] Kingma, D. and Ba, J. (2017). Adam: a Method for Stochastic Optimization. Retrieved from: https://arxiv.org/pdf/1412.6980.pdf
 
-[2] Matthew D. Zeiler (2012) ADADELTA: An Adaptive Learning Rate Method. Retrieved from: https://arxiv.org/pdf/1212.5701.pdf
+[2] Matthew D. Zeiler (2012). ADADELTA: An Adaptive Learning Rate Method. Retrieved from: https://arxiv.org/pdf/1212.5701.pdf
 
 ### Reinforcement learning
-[1] Schultx, W., et al. (1997) Predictive Reward Signal of Dopamine Neurons Science 275: 1593-1599
+[1] Schultx, W. (1997). Predictive Reward Signal of Dopamine Neurons Science 275: 1593-1599
 
 [2] Doya K. (2007). Reinforcement learning: Computational theory and biological mechanisms. HFSP journal, 1(1), 30–40. doi:10.2976/1.2732246/10.2976/1
 
-[3] Hado V., Arthur G., and David S. (2015) Deep Reinforcement Learning with Double Q-learning. Retrieved from: https://arxiv.org/pdf/1509.06461.pdf
+[3] Hado V., Arthur G., and David S. (2015). Deep Reinforcement Learning with Double Q-learning. Retrieved from: https://arxiv.org/pdf/1509.06461.pdf
 
 [4] A.Nair et al. (2015). Massively Parallel Methods for Deep Reinforcement Learning. Retrieved from: https://arxiv.org/pdf/1507.04296.pdf
 
@@ -57,9 +57,9 @@ Prioritized Experience Replay. Retrieved from: https://arxiv.org/pdf/1511.05952.
 
 [4] Alex Krizhevsky. "CIFAR-10 and CIFAR-100 datasets"
 
-[5] Tarin Clanuwat et al. "Deep Learning for Classical Japanese Literature." arXiv:1812.01718
+[5] Tarin Clanuwat et al. (2018). Deep Learning for Classical Japanese Literature. Retrieved from: https://arxiv.org/pdf/1812.01718.pdf
 
-[6] G.B. Huang, M. Ramesh, T. Berg, E. Learned-Miller. "Labeled Faces in the Wild: A Database for Studying Face Recognition in Unconstrained Environments." University of Massachusetts, Amherst, Technical Report 07-49, 2007. 
+[6] G.B. Huang, M. Ramesh, T. Berg, E. Learned-Miller. (2008). Labeled Faces in the Wild: A Database for Studying Face Recognition in Unconstrained Environments. Retrieved from: http://vis-www.cs.umass.edu/lfw/lfw.pdf
 
 [7] "LFWcrop Face Dataset" Retrieved from http://conradsanderson.id.au/lfwcrop/
 
