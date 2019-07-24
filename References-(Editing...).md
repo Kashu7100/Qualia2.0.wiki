@@ -42,7 +42,9 @@ Prioritized Experience Replay. Retrieved from: https://arxiv.org/pdf/1511.05952.
 
 [2] Mirza, M., Osindero, S. (2014). Conditional Generative Adversarial Nets. Retrieved from: https://arxiv.org/pdf/1411.1784
 
-[3] Zhu, J., Park, T., and others. (2018). Unpaired Image-to-Image Translation using Cycle-Consistent Adversarial Networks. Retrieved from: https://arxiv.org/pdf/1703.10593.pdf
+[3] Mao, X., Li, Q., Xie, H., Lau, R., Wang, Z., Smolley, S. (2017). Least Squares Generative Adversarial Networks. Retrieved from: https://arxiv.org/pdf/1611.04076.pdf
+
+[4] Zhu, J., Park, T., and others. (2018). Unpaired Image-to-Image Translation using Cycle-Consistent Adversarial Networks. Retrieved from: https://arxiv.org/pdf/1703.10593.pdf
 
 ### NLP
 [1] Mikolov, T., Chen, K., Corrado, G., and Dean, J. (2013). Efficient estimation of word representations in vector space. Retrieved from: https://arxiv.org/pdf/1301.3781.pdf
