@@ -38,13 +38,16 @@ Prioritized Experience Replay. Retrieved from: https://arxiv.org/pdf/1511.05952.
 [8] Fortunato, M., Azar, M., Piot, B., and others. (2018). Noisy Networks for Exploration. Retrieved from: https://arxiv.org/pdf/1706.10295.pdf. 
 
 ### GAN
-[1] Alec Radford, Luke Metz, Soumith Chintala. (2016). Unsupervised Representation Learning with Deep Convolutional Generative Adversarial Networks. Retrieved from: https://arxiv.org/pdf/1511.06434.pdf 
 
-[2] Mirza, M., Osindero, S. (2014). Conditional Generative Adversarial Nets. Retrieved from: https://arxiv.org/pdf/1411.1784
+[1] Goodfellow, I., Pouget-Abadie, J., Mirza, M., Xu, B., Warde-Farley, D., Ozair, S., Courville, A., and Bengio, Y. (2014). Generative Adversarial Networks. Retrieved from: https://arxiv.org/pdf/1406.2661.pdf
 
-[3] Mao, X., Li, Q., Xie, H., Lau, R., Wang, Z., Smolley, S. (2017). Least Squares Generative Adversarial Networks. Retrieved from: https://arxiv.org/pdf/1611.04076.pdf
+[2] Alec Radford, Luke Metz, Soumith Chintala. (2016). Unsupervised Representation Learning with Deep Convolutional Generative Adversarial Networks. Retrieved from: https://arxiv.org/pdf/1511.06434.pdf 
 
-[4] Zhu, J., Park, T., and others. (2018). Unpaired Image-to-Image Translation using Cycle-Consistent Adversarial Networks. Retrieved from: https://arxiv.org/pdf/1703.10593.pdf
+[3] Mirza, M., Osindero, S. (2014). Conditional Generative Adversarial Nets. Retrieved from: https://arxiv.org/pdf/1411.1784
+
+[4] Mao, X., Li, Q., Xie, H., Lau, R., Wang, Z., Smolley, S. (2017). Least Squares Generative Adversarial Networks. Retrieved from: https://arxiv.org/pdf/1611.04076.pdf
+
+[5] Zhu, J., Park, T., and others. (2018). Unpaired Image-to-Image Translation using Cycle-Consistent Adversarial Networks. Retrieved from: https://arxiv.org/pdf/1703.10593.pdf
 
 ### NLP
 [1] Mikolov, T., Chen, K., Corrado, G., and Dean, J. (2013). Efficient estimation of word representations in vector space. Retrieved from: https://arxiv.org/pdf/1301.3781.pdf
