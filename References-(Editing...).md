@@ -39,6 +39,8 @@ Prioritized Experience Replay. Retrieved from: https://arxiv.org/pdf/1511.05952.
 
 [9] Fortunato, M., Azar, M., Piot, B., and others. (2018). Noisy Networks for Exploration. Retrieved from: https://arxiv.org/pdf/1706.10295.pdf. 
 
+[10] Scott Fujimoto, Herke van Hoof, David Meger. (2018). Addressing Function Approximation Error in Actor-Critic Methods. Retrieved from: https://arxiv.org/pdf/1802.09477.pdf
+
 ### GAN
 
 [1] Goodfellow, I., Pouget-Abadie, J., Mirza, M., Xu, B., Warde-Farley, D., Ozair, S., Courville, A., and Bengio, Y. (2014). Generative Adversarial Networks. Retrieved from: https://arxiv.org/pdf/1406.2661.pdf
