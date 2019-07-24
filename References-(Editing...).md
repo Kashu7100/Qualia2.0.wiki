@@ -17,23 +17,23 @@
 ### Optimizer
 [1] Kingma, D. and Ba, J. (2017). Adam: a Method for Stochastic Optimization. Retrieved from: https://arxiv.org/pdf/1412.6980.pdf
 
-[2] Matthew D. Zeiler (2012). ADADELTA: An Adaptive Learning Rate Method. Retrieved from: https://arxiv.org/pdf/1212.5701.pdf
+[2] Zeiler, M. (2012). ADADELTA: An Adaptive Learning Rate Method. Retrieved from: https://arxiv.org/pdf/1212.5701.pdf
 
 ### RL
 [1] Schultx, W. (1997). Predictive Reward Signal of Dopamine Neurons Science 275: 1593-1599
 
-[2] Doya K. (2007). Reinforcement learning: Computational theory and biological mechanisms. HFSP journal, 1(1), 30–40. doi:10.2976/1.2732246/10.2976/1
+[2] Doya, K. (2007). Reinforcement learning: Computational theory and biological mechanisms. HFSP journal, 1(1), 30–40. doi:10.2976/1.2732246/10.2976/1
 
-[3] Hado V., Arthur G., and David S. (2015). Deep Reinforcement Learning with Double Q-learning. Retrieved from: https://arxiv.org/pdf/1509.06461.pdf
+[3] Hado, V., Arthur, G., and David, S. (2015). Deep Reinforcement Learning with Double Q-learning. Retrieved from: https://arxiv.org/pdf/1509.06461.pdf
 
-[4] A.Nair et al. (2015). Massively Parallel Methods for Deep Reinforcement Learning. Retrieved from: https://arxiv.org/pdf/1507.04296.pdf
+[4] Nair, A. et al. (2015). Massively Parallel Methods for Deep Reinforcement Learning. Retrieved from: https://arxiv.org/pdf/1507.04296.pdf
 
-[5] Z.Wang et al (2016). Dueling Network Architectures for Deep Reinforcement Learning. Retrieved from:  https://arxiv.org/pdf/1511.06581.pdf
+[5] Wang, Z. et al (2016). Dueling Network Architectures for Deep Reinforcement Learning. Retrieved from:  https://arxiv.org/pdf/1511.06581.pdf
 
 [6] Schaul, T., Quan, J., Antonoglou, I., and Silver, D. (2015). 
 Prioritized Experience Replay. Retrieved from: https://arxiv.org/pdf/1511.05952.pdf  
 
-[7] Bellemare, M., Dabney, W., Munos, R. (2017). A Distributional Perspective on Reinforcement Learning  Retrieved from: https://arxiv.org/pdf/1707.06887.pdf
+[7] Bellemare, M., Dabney, W., and Munos, R. (2017). A Distributional Perspective on Reinforcement Learning  Retrieved from: https://arxiv.org/pdf/1707.06887.pdf
 
 [8] Fortunato, M., Azar, M., Piot, B., and others. (2018). Noisy Networks for Exploration. Retrieved from: https://arxiv.org/pdf/1706.10295.pdf. 
 
@@ -41,11 +41,11 @@ Prioritized Experience Replay. Retrieved from: https://arxiv.org/pdf/1511.05952.
 
 [1] Goodfellow, I., Pouget-Abadie, J., Mirza, M., Xu, B., Warde-Farley, D., Ozair, S., Courville, A., and Bengio, Y. (2014). Generative Adversarial Networks. Retrieved from: https://arxiv.org/pdf/1406.2661.pdf
 
-[2] Alec Radford, Luke Metz, Soumith Chintala. (2016). Unsupervised Representation Learning with Deep Convolutional Generative Adversarial Networks. Retrieved from: https://arxiv.org/pdf/1511.06434.pdf 
+[2] Radford, A., Metz, L., and Chintala, S. (2016). Unsupervised Representation Learning with Deep Convolutional Generative Adversarial Networks. Retrieved from: https://arxiv.org/pdf/1511.06434.pdf 
 
-[3] Mirza, M., Osindero, S. (2014). Conditional Generative Adversarial Nets. Retrieved from: https://arxiv.org/pdf/1411.1784
+[3] Mirza, M. and Osindero, S. (2014). Conditional Generative Adversarial Nets. Retrieved from: https://arxiv.org/pdf/1411.1784
 
-[4] Mao, X., Li, Q., Xie, H., Lau, R., Wang, Z., Smolley, S. (2017). Least Squares Generative Adversarial Networks. Retrieved from: https://arxiv.org/pdf/1611.04076.pdf
+[4] Mao, X., Li, Q., Xie, H., Lau, R., Wang, Z., and Smolley, S. (2017). Least Squares Generative Adversarial Networks. Retrieved from: https://arxiv.org/pdf/1611.04076.pdf
 
 [5] Zhu, J., Park, T., and others. (2018). Unpaired Image-to-Image Translation using Cycle-Consistent Adversarial Networks. Retrieved from: https://arxiv.org/pdf/1703.10593.pdf
 
@@ -55,22 +55,20 @@ Prioritized Experience Replay. Retrieved from: https://arxiv.org/pdf/1511.05952.
 ### Datasets
 [1] Y. LeCun, L. Bottou, Y. Bengio, and P. Haffner. (1998). Gradient-based learning applied to document recognition. Retrieved from: http://vision.stanford.edu/cs598_spring07/papers/Lecun98.pdf
 
-[2] Han Xiao, Kashif Rasul, Roland Vollgraf. (2017). Fashion-MNIST: a Novel Image Dataset for Benchmarking Machine Learning Algorithms. Retrieved from: https://arxiv.org/pdf/1708.07747.pdf
+[2] Xiao, H., Rasul, K., and Vollgraf, R. (2017). Fashion-MNIST: a Novel Image Dataset for Benchmarking Machine Learning Algorithms. Retrieved from: https://arxiv.org/pdf/1708.07747.pdf
 
-[3] Cohen, G., Afshar, S., Tapson, J., & van Schaik, A. (2017). EMNIST: an extension of MNIST to handwritten letters. Retrieved from: http://arxiv.org/abs/1702.05373
+[3] Cohen, G., Afshar, S., Tapson, J., and van Schaik, A. (2017). EMNIST: an extension of MNIST to handwritten letters. Retrieved from: http://arxiv.org/abs/1702.05373
 
-[4] Alex Krizhevsky. "CIFAR-10 and CIFAR-100 datasets"
+[4] Clanuwat, T., et al. (2018). Deep Learning for Classical Japanese Literature. Retrieved from: https://arxiv.org/pdf/1812.01718.pdf
 
-[5] Tarin Clanuwat et al. (2018). Deep Learning for Classical Japanese Literature. Retrieved from: https://arxiv.org/pdf/1812.01718.pdf
+[5] Huang, G.B., Ramesh, M., Berg, T., and Learned-Miller, E. (2008). Labeled Faces in the Wild: A Database for Studying Face Recognition in Unconstrained Environments. Retrieved from: http://vis-www.cs.umass.edu/lfw/lfw.pdf
 
-[6] G.B. Huang, M. Ramesh, T. Berg, E. Learned-Miller. (2008). Labeled Faces in the Wild: A Database for Studying Face Recognition in Unconstrained Environments. Retrieved from: http://vis-www.cs.umass.edu/lfw/lfw.pdf
+[6] Alex Krizhevsky. "CIFAR-10 and CIFAR-100 datasets"
 
 [7] "LFWcrop Face Dataset" Retrieved from http://conradsanderson.id.au/lfwcrop/
 
-[8] "KMNIST Dataset" (created by CODH), adapted from "Kuzushiji Dataset" (created by NIJL and others), doi:10.20676/00000341
-
 ### Environments
-[1] G.  Brockman,  V.  Cheung,  L.  Pettersson,  J.  Schneider,  J.  Schulman,J. Tang, and W. Zaremba. (2016). Openai gym. Retrieved from: https://arxiv.org/pdf/1606.01540.pdf
+[1] Brockman, G., Cheung, V., Pettersson, L., Schneider, J., Schulman, J., Tang, J., and Zaremba, W. (2016). Openai gym. Retrieved from: https://arxiv.org/pdf/1606.01540.pdf
 
 ## Online resources
 [1] Pytorch.org. (2019). PyTorch documentation — PyTorch master documentation. [online] Available at: https://pytorch.org/docs/stable/index.html.
