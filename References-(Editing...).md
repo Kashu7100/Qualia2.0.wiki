@@ -24,18 +24,20 @@
 
 [2] Doya, K. (2007). Reinforcement learning: Computational theory and biological mechanisms. HFSP journal, 1(1), 30–40. doi:10.2976/1.2732246/10.2976/1
 
-[3] Hado, V., Arthur, G., and David, S. (2015). Deep Reinforcement Learning with Double Q-learning. Retrieved from: https://arxiv.org/pdf/1509.06461.pdf
+[3] Volodymyr Mnih, Koray Kavukcuoglu, David Silver, Andrei A. Rusu, Joel Veness, Marc G. Bellemare, Alex Graves, Martin Riedmiller, Andreas K. Fidjeland, Georg Ostrovski, Stig Petersen, Charles Beattie, Amir Sadik, Ioannis Antonoglou, Helen King, Dharshan Kumaran, Daan Wierstra, Shane Legg, and Demis Hassabis (2015). Human-level control through deep reinforcement learning. Retrieved from: https://www.nature.com/articles/nature14236
 
-[4] Nair, A. et al. (2015). Massively Parallel Methods for Deep Reinforcement Learning. Retrieved from: https://arxiv.org/pdf/1507.04296.pdf
+[4] Hado, V., Arthur, G., and David, S. (2015). Deep Reinforcement Learning with Double Q-learning. Retrieved from: https://arxiv.org/pdf/1509.06461.pdf
 
-[5] Wang, Z. et al (2016). Dueling Network Architectures for Deep Reinforcement Learning. Retrieved from:  https://arxiv.org/pdf/1511.06581.pdf
+[5] Nair, A. et al. (2015). Massively Parallel Methods for Deep Reinforcement Learning. Retrieved from: https://arxiv.org/pdf/1507.04296.pdf
 
-[6] Schaul, T., Quan, J., Antonoglou, I., and Silver, D. (2015). 
+[6] Wang, Z. et al (2016). Dueling Network Architectures for Deep Reinforcement Learning. Retrieved from:  https://arxiv.org/pdf/1511.06581.pdf
+
+[7] Schaul, T., Quan, J., Antonoglou, I., and Silver, D. (2015). 
 Prioritized Experience Replay. Retrieved from: https://arxiv.org/pdf/1511.05952.pdf  
 
-[7] Bellemare, M., Dabney, W., and Munos, R. (2017). A Distributional Perspective on Reinforcement Learning  Retrieved from: https://arxiv.org/pdf/1707.06887.pdf
+[8] Bellemare, M., Dabney, W., and Munos, R. (2017). A Distributional Perspective on Reinforcement Learning  Retrieved from: https://arxiv.org/pdf/1707.06887.pdf
 
-[8] Fortunato, M., Azar, M., Piot, B., and others. (2018). Noisy Networks for Exploration. Retrieved from: https://arxiv.org/pdf/1706.10295.pdf. 
+[9] Fortunato, M., Azar, M., Piot, B., and others. (2018). Noisy Networks for Exploration. Retrieved from: https://arxiv.org/pdf/1706.10295.pdf. 
 
 ### GAN
 
