@@ -14,6 +14,9 @@
 [7] 原田達也 (2017). 画像認識. 講談社
 
 ## Papers
+### Structure
+[1] Vincent Dumoulin and Francesco Visin. (2018). A guide to convolution arithmetic for deep learning. Retrieved from: https://arxiv.org/pdf/1603.07285.pdf    
+
 ### Optimizer
 [1] Diederik P. Kingma, and Jimmy Ba (2017). Adam: a Method for Stochastic Optimization. Retrieved from: https://arxiv.org/pdf/1412.6980.pdf
 
