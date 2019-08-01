@@ -76,12 +76,8 @@ $ python setup.py install
 * To run `mujoco-py`, [MuJoCo](http://www.mujoco.org/index.html) needs to be installed on the machine.
 * For windows, install [Microsoft Visual C++ Build Tools 2015](https://download.microsoft.com/download/5/f/7/5f7acaeb-8363-451f-9425-68a90f98b238/visualcppbuildtools_full.exe?fixForIE=.exe) with Windows 8.1 SDK and Windows 10 SDK options
 
-5. Install roboschool
-```bash
-$ pip install roboschool
-```
-
 #### 2. Install PyBullet Gymperium
+I highly recommend PyBullet as a free open source alternative to MuJoCo for continuous control tasks.
 > PyBullet Gymperium is an open-source implementation of the OpenAI Gym MuJoCo environments for use with the OpenAI Gym Reinforcement Learning Research Platform in support of open research.
 ```bash
 git clone https://github.com/benelot/pybullet-gym.git
