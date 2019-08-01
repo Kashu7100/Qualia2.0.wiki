@@ -7,7 +7,7 @@
 * [Python 3.6+](https://www.python.org/)
 
 ## Recommended
-Ubuntu is recommended for the installation environment. Some of the package fails to build on Windows.
+Ubuntu is recommended for the installation environment. Some packages fail to build on Windows.
 
 * [Ubuntu Desktop](https://ubuntu.com/download/desktop)
 
