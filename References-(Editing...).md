@@ -18,9 +18,13 @@
 [1] Vincent Dumoulin and Francesco Visin. (2018). **A guide to convolution arithmetic for deep learning**. Retrieved from: https://arxiv.org/pdf/1603.07285.pdf    
 
 ### Optimizer
-[1] Diederik P. Kingma, and Jimmy Ba (2017). **Adam: a Method for Stochastic Optimization**. Retrieved from: https://arxiv.org/pdf/1412.6980.pdf
+[1]Sebastian Ruder (2017). **An overview of gradient descent optimizationalgorithms**. Retrieved from: https://arxiv.org/pdf/1609.04747.pdf
 
-[2] Matthew D. Zeiler. (2012). **ADADELTA: An Adaptive Learning Rate Method**. Retrieved from: https://arxiv.org/pdf/1212.5701.pdf
+[2] Diederik P. Kingma, and Jimmy Ba (2017). **Adam: a Method for Stochastic Optimization**. Retrieved from: https://arxiv.org/pdf/1412.6980.pdf
+
+[3] Matthew D. Zeiler. (2012). **ADADELTA: An Adaptive Learning Rate Method**. Retrieved from: https://arxiv.org/pdf/1212.5701.pdf
+
+[4] John Duchi, Elad Hazan, and Yoram Singer. (2011). **Adaptive Subgradient Methods for Online Learning and Stochastic Optimization**. Retrieved from: https://stanford.edu/~jduchi/projects/DuchiHaSi10_colt.pdf
 
 ### RL
 [1] Wolfram Schultz. (1998). **Predictive Reward Signal of Dopamine Neurons**. Retrieved from: https://www.physiology.org/doi/full/10.1152/jn.1998.80.1.1
