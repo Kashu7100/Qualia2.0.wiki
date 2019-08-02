@@ -42,7 +42,9 @@ Prioritized Experience Replay. Retrieved from: https://arxiv.org/pdf/1511.05952.
 
 [9] Meire Fortunato, Mohammad Gheshlaghi Azar, Bilal Piot, Jacob Menick, Ian Osband, Alex Graves, Vlad Mnih, Remi Munos, Demis Hassabis, Olivier Pietquin, Charles Blundell, and Shane Legg. (2018). Noisy Networks for Exploration. Retrieved from: https://arxiv.org/pdf/1706.10295.pdf. 
 
-[10] Scott Fujimoto, Herke van Hoof, and David Meger. (2018). Addressing Function Approximation Error in Actor-Critic Methods. Retrieved from: https://arxiv.org/pdf/1802.09477.pdf
+[10] Matteo Hessel, Joseph Modayil, Hado van Hasselt, Tom Schaul, Georg Ostrovski, Will Dabney, Dan Horgan, Bilal Piot, Mohammad Azar, and David Silver. (2017). Rainbow: Combining Improvements in Deep Reinforcement Learning Retrieved from: https://arxiv.org/pdf/1710.02298.pdf
+
+[11] Scott Fujimoto, Herke van Hoof, and David Meger. (2018). Addressing Function Approximation Error in Actor-Critic Methods. Retrieved from: https://arxiv.org/pdf/1802.09477.pdf
 
 ### GAN
 
