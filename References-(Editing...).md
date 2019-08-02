@@ -48,6 +48,8 @@
 
 [12] Scott Fujimoto, Herke van Hoof, and David Meger. (2018). **Addressing Function Approximation Error in Actor-Critic Methods**. Retrieved from: https://arxiv.org/pdf/1802.09477.pdf
 
+[13] John Schulman, Sergey Levine, Philipp Moritz, Michael I. Jordan, and Pieter Abbeel. (2015). **Trust Region Policy Optimization**. Retrieved from: https://arxiv.org/pdf/1502.05477.pdf 
+
 ### GAN
 
 [1] Ian J. Goodfellow, Jean Pouget-Abadie, Mehdi Mirza, Bing Xu, David Warde-Farley, Sherjil Ozair, Aaron Courville, and Yoshua Bengio. (2014). **Generative Adversarial Networks**. Retrieved from: https://arxiv.org/pdf/1406.2661.pdf
