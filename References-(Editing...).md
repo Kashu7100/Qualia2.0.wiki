@@ -44,7 +44,9 @@
 
 [10] Matteo Hessel, Joseph Modayil, Hado van Hasselt, Tom Schaul, Georg Ostrovski, Will Dabney, Dan Horgan, Bilal Piot, Mohammad Azar, and David Silver. (2017). **Rainbow: Combining Improvements in Deep Reinforcement Learning**. Retrieved from: https://arxiv.org/pdf/1710.02298.pdf
 
-[11] Scott Fujimoto, Herke van Hoof, and David Meger. (2018). **Addressing Function Approximation Error in Actor-Critic Methods**. Retrieved from: https://arxiv.org/pdf/1802.09477.pdf
+[11] Timothy P. Lillicrap, Jonathan J. Hunt, Alexander Pritzel, Nicolas Heess, Tom Erez, Yuval Tassa, David Silver, and Daan Wierstra. (2015). **Continuous control with deep reinforcement learning**. Retrieved from: https://arxiv.org/pdf/1509.02971.pdf
+
+[12] Scott Fujimoto, Herke van Hoof, and David Meger. (2018). **Addressing Function Approximation Error in Actor-Critic Methods**. Retrieved from: https://arxiv.org/pdf/1802.09477.pdf
 
 ### GAN
 
