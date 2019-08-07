@@ -66,6 +66,9 @@
 
 [5] Jun-Yan Zhu, Taesung Park, Phillip Isola, and Alexei A. Efros. (2018). **Unpaired Image-to-Image Translation using Cycle-Consistent Adversarial Networks**. Retrieved from: https://arxiv.org/pdf/1703.10593.pdf
 
+### Pose Estimation
+[1] Zhe Cao and Tomas Simon and Shih-En Wei and Yaser Sheikh. (2017). **Realtime Multi-Person 2D Pose Estimation using Part Affinity Fields**.
+
 ### NLP
 [1] Tomas Mikolov, Kai Chen, Greg Corrado, and Jeffrey Dean. (2013). **Efficient estimation of word representations in vector space**. Retrieved from: https://arxiv.org/pdf/1301.3781.pdf
 
