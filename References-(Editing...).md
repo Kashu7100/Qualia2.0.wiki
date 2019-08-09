@@ -83,9 +83,9 @@
 
 [5] Huang, G.B., Ramesh, M., Berg, T., and Learned-Miller, E. (2008). **Labeled Faces in the Wild: A Database for Studying Face Recognition in Unconstrained Environments**. Retrieved from: http://vis-www.cs.umass.edu/lfw/lfw.pdf
 
-[6] Alex Krizhevsky. "CIFAR-10 and CIFAR-100 datasets"
+[6] Alex Krizhevsky. (2009). **Learning Multiple Layers of Features from Tiny Images**. Retrieved from: https://www.cs.toronto.edu/~kriz/learning-features-2009-TR.pdf
 
-[7] "LFWcrop Face Dataset" Retrieved from http://conradsanderson.id.au/lfwcrop/
+[7] Tsung-Yi Lin, Michael Maire, Serge Belongie, Lubomir Bourdev, Ross Girshick, James Hays, Pietro Perona, Deva Ramanan, C. Lawrence Zitnick, and Piotr Dollár. (2015). **Microsoft COCO: Common Objects in Context**. Retrieved from: https://arxiv.org/pdf/1405.0312.pdf
 
 ### Environments
 [1] Brockman, G., Cheung, V., Pettersson, L., Schneider, J., Schulman, J., Tang, J., and Zaremba, W. (2016). **Openai gym**. Retrieved from: https://arxiv.org/pdf/1606.01540.pdf
