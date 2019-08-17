@@ -72,6 +72,8 @@
 ### NLP
 [1] Tomas Mikolov, Kai Chen, Greg Corrado, and Jeffrey Dean. (2013). **Efficient estimation of word representations in vector space**. Retrieved from: https://arxiv.org/pdf/1301.3781.pdf
 
+[2] Jeffrey Pennington, Richard Socher, and Christopher D. Manning. (2014). **GloVe: Global Vectors for Word Representation**. Retrieved from: https://nlp.stanford.edu/pubs/glove.pdf
+
 ### Datasets
 [1] Y. LeCun, L. Bottou, Y. Bengio, and P. Haffner. (1998). **Gradient-based learning applied to document recognition**. Retrieved from: http://vision.stanford.edu/cs598_spring07/papers/Lecun98.pdf
 
