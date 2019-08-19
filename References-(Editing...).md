@@ -18,7 +18,7 @@
 [1] Vincent Dumoulin and Francesco Visin. (2018). **A guide to convolution arithmetic for deep learning**. Retrieved from: https://arxiv.org/pdf/1603.07285.pdf    
 
 ### Optimizer
-[1]Sebastian Ruder (2017). **An overview of gradient descent optimizationalgorithms**. Retrieved from: https://arxiv.org/pdf/1609.04747.pdf
+[1]Sebastian Ruder (2017). **An overview of gradient descent optimization algorithms**. Retrieved from: https://arxiv.org/pdf/1609.04747.pdf
 
 [2] Diederik P. Kingma, and Jimmy Ba (2017). **Adam: a Method for Stochastic Optimization**. Retrieved from: https://arxiv.org/pdf/1412.6980.pdf
 
@@ -100,3 +100,5 @@
 [2] SciPy.org. (2019). **Numpy documentation - NumPy v1.16 Manual**. [online] Available at: https://docs.scipy.org/doc/numpy/
 
 [3] Wikipedia.org. (2019). **Automatic differentiation**. [online] Available at: https://en.wikipedia.org/wiki/Automatic_differentiation
+
+[4] PyBullet.org (2019). **Bullet Real-Time Physics Simulation**. [online] Available at: https://pybullet.org/wordpress/
