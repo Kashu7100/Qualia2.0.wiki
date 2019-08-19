@@ -26,6 +26,8 @@
 
 [4] John Duchi, Elad Hazan, and Yoram Singer. (2011). **Adaptive Subgradient Methods for Online Learning and Stochastic Optimization**. Retrieved from: https://stanford.edu/~jduchi/projects/DuchiHaSi10_colt.pdf
 
+[5] Liyuan Liu, Haoming Jiang, Pengcheng He, Weizhu Chen, Xiaodong Liu, Jianfeng Gao, and Jiawei Han. (2019). **On the Variance of the Adaptive Learning Rate and Beyond**. Retrieved from: https://arxiv.org/pdf/1908.03265.pdf
+
 ### RL
 [1] Wolfram Schultz. (1998). **Predictive Reward Signal of Dopamine Neurons**. Retrieved from: https://www.physiology.org/doi/full/10.1152/jn.1998.80.1.1
 
