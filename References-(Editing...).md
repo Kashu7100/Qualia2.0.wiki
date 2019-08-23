@@ -15,7 +15,15 @@
 
 ## Papers
 ### Structure
-[1] Vincent Dumoulin and Francesco Visin. (2018). **A guide to convolution arithmetic for deep learning**. Retrieved from: https://arxiv.org/pdf/1603.07285.pdf    
+[1] Vincent Dumoulin and Francesco Visin. (2018). **A guide to convolution arithmetic for deep learning**. Retrieved from: https://arxiv.org/pdf/1603.07285.pdf   
+
+[2] Alex Krizhevsky. (2014). **One weird trick for parallelizing convolutional neural networks**. Retrieved from: https://arxiv.org/pdf/1404.5997.pdf
+
+[3] Karen Simonyan and Andrew Zisserman. (2015). **Very Deep Convolutional Networks for Large-Scale Image Recognition**. Retrieved from: https://arxiv.org/pdf/1409.1556.pdf
+
+[4] Forrest N. Iandola, Song Han, Matthew W. Moskewicz, Khalid Ashraf, William J. Dally, and Kurt Keutzer. (2016). **SqueezeNet: AlexNet-level accuracy with 50x fewer parameters and <0.5MB model size**. Retrieved from: https://arxiv.org/pdf/1602.07360.pdf
+
+[5] Gao Huang, Zhuang Liu, Laurens van der Maaten, and Kilian Q. Weinberger. (2018). **Densely Connected Convolutional Networks**. Retrieved from: https://arxiv.org/pdf/1608.06993.pdf
 
 ### Optimizer
 [1]Sebastian Ruder (2017). **An overview of gradient descent optimization algorithms**. Retrieved from: https://arxiv.org/pdf/1609.04747.pdf
