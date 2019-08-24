@@ -3,7 +3,7 @@
 </p>
 Welcome to the Qualia wiki! Qualia is a deep learning framework deeply integrated with automatic differentiation and dynamic graphing with CUDA acceleration. 
 
-## vision
+## vision models
 | Model | Implemented | Pre-trained |
 | ---- | --- | ---- |
 | AlexNet | <ul><li>- [x] </li></ul> | <ul><li>- [x] </li></ul> |
