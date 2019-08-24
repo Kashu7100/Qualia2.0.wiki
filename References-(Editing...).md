@@ -36,6 +36,8 @@
 
 [5] Liyuan Liu, Haoming Jiang, Pengcheng He, Weizhu Chen, Xiaodong Liu, Jianfeng Gao, and Jiawei Han. (2019). **On the Variance of the Adaptive Learning Rate and Beyond**. Retrieved from: https://arxiv.org/pdf/1908.03265.pdf
 
+[6] Timothy Dozat. (2015). **Incorporating Nesterov Momentum intoAdam**. Retrieved from: http://cs229.stanford.edu/proj2015/054_report.pdf
+
 ### RL
 [1] Wolfram Schultz. (1998). **Predictive Reward Signal of Dopamine Neurons**. Retrieved from: https://www.physiology.org/doi/full/10.1152/jn.1998.80.1.1
 
