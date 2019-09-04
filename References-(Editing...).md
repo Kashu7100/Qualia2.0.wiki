@@ -38,6 +38,8 @@
 
 [6] Timothy Dozat. (2015). **Incorporating Nesterov Momentum intoAdam**. Retrieved from: http://cs229.stanford.edu/proj2015/054_report.pdf
 
+[7] Boris Ginsburg, Patrice Castonguay, Oleksii Hrinchuk, Oleksii Kuchaiev, Vitaly Lavrukhin, Ryan Leary, Jason Li, Huyen Nguyen, and Jonathan M. Cohen (2019). **Stochastic Gradient Methods with Layer-wise Adaptive Moments for Training of Deep Networks**. Retrieved from:  https://arxiv.org/pdf/1905.11286.pdf
+
 ### RL
 [1] Wolfram Schultz. (1998). **Predictive Reward Signal of Dopamine Neurons**. Retrieved from: https://www.physiology.org/doi/full/10.1152/jn.1998.80.1.1
 
